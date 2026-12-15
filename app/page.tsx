@@ -446,6 +446,9 @@ export default function Home() {
             <Link href="/docs" className="btn btn-primary">
               Read the docs
             </Link>
+            <Link href="/download" className="btn btn-ghost">
+              Download Navigator
+            </Link>
             <Link href="/contact" className="btn btn-ghost">
               Talk to us
             </Link>

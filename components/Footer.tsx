@@ -16,6 +16,7 @@ const SECTIONS = [
     links: [
       { href: "/technology", label: "Technology" },
       { href: "/products", label: "Products" },
+      { href: "/download", label: "Download Navigator" },
       { href: "/vision", label: "Vision" },
       { href: "/docs", label: "Documentation" },
       { href: "/blogs", label: "Engineering journal" },
