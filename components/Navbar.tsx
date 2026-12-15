@@ -25,6 +25,7 @@ const LINKS = [
   { href: "/vision", label: "Vision" },
   { href: "/technology", label: "Technology" },
   { href: "/products", label: "Products" },
+  { href: "/download", label: "Download" },
   { href: "/blogs", label: "Blogs" },
   { href: "/docs", label: "Docs" },
   { href: "/team", label: "Team" },
