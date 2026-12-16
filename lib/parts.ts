@@ -228,9 +228,9 @@ export const PARTS: Part[] = [
     audience:
       "People building and flying the flight controller, and ground control stations that need a simulator.",
     version: [
-      { label: "Latest published release", value: "v0.2.1 (2026-11-10)" },
-      { label: "Pinned dependencies", value: "NavHAL v0.4.2, VaiOS v0.2.3, NavLink v2.4.0" },
-      { label: "Simulator ABI", value: "Main has SITL ABI 6; no release carries it yet" },
+      { label: "Latest published release", value: "v0.7.3 (2026-12-15)" },
+      { label: "Pinned dependencies", value: "NavHAL v0.4.1, VaiOS v0.2.4, NavLink v4.5.0" },
+      { label: "Simulator ABI", value: "SITL ABI 7" },
     ],
     sections: [
       {
@@ -363,7 +363,7 @@ export const PARTS: Part[] = [
     audience: "Pilots and developers tuning and testing Vayu flight controllers.",
     version: [
       { label: "Navigator", value: "Packaged releases at navrobotec.in/download" },
-      { label: "NavLink submodule", value: "v2.4.0" },
+      { label: "NavLink submodule", value: "v4.5.0" },
       { label: "Simulator SDK", value: "Vayu v0.7.3" },
       { label: "vayu_headless", value: "0.0.1" },
     ],
