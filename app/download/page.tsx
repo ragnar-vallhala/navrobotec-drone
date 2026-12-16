@@ -26,8 +26,9 @@ export default async function Download() {
           <p className="label label-signal">Navigator</p>
           <h1 className="h1">Download Navigator</h1>
           <p className={`lede ${styles.lede}`}>
-            The ground station for VAYU and VaiOS: plan a mission, watch the
-            aircraft, and fly it in the simulator first.
+            The ground station for VAYU and VaiOS: plan a mission and watch the
+            aircraft. The Linux and macOS builds also include a flight
+            simulator.
           </p>
           {release && (
             <p className={`data ${styles.version}`}>
