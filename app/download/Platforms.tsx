@@ -33,6 +33,7 @@ const CARDS: Card[] = [
     os: "windows",
     title: "Windows",
     requirement: "Windows 64-bit installer",
+    note: "Flight simulator not included yet (Linux and macOS only).",
     steps: ["Run the setup file and follow the installer.", "Start Navigator from the Start menu."],
     verify: "Get-FileHash <file> -Algorithm SHA256",
   },
@@ -48,6 +49,7 @@ const CARDS: Card[] = [
     os: "linux",
     title: "Linux",
     requirement: "x86_64 AppImage",
+    note: "Includes the flight simulator.",
     steps: [
       "Make it executable: chmod +x <file>",
       "Run it: ./<file>",

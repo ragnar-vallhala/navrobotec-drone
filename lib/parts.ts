@@ -228,9 +228,9 @@ export const PARTS: Part[] = [
     audience:
       "People building and flying the flight controller, and ground control stations that need a simulator.",
     version: [
-      { label: "Latest published release", value: "v0.2.1 (2026-11-10)" },
-      { label: "Pinned dependencies", value: "NavHAL v0.4.2, VaiOS v0.2.3, NavLink v2.4.0" },
-      { label: "Simulator ABI", value: "Main has SITL ABI 6; no release carries it yet" },
+      { label: "Latest published release", value: "v0.7.3 (2026-12-15)" },
+      { label: "Pinned dependencies", value: "NavHAL v0.4.1, VaiOS v0.2.4, NavLink v4.5.0" },
+      { label: "Simulator ABI", value: "SITL ABI 7" },
     ],
     sections: [
       {
@@ -357,14 +357,14 @@ export const PARTS: Part[] = [
     kicker: "Ground control station",
     href: "/docs/navigator",
     summary:
-      "The Vayu ground control station: a Qt6 desktop application with live views, calibration, and an in-app simulator. No packaged release yet.",
+      "The Vayu ground control station: a Qt6 desktop application with live views, calibration, and an in-app simulator.",
     overview:
       "Navigator is the Vayu ground control station, a Qt6 desktop application. It connects over serial or network and has attitude, IMU, RC, motor, control-loop, packet and log views, calibration and settings, and an in-app simulator (SITL) with a 3D world. The same repository holds a headless Python SDK, vayu_headless, and a PID autotuner.",
     audience: "Pilots and developers tuning and testing Vayu flight controllers.",
     version: [
-      { label: "Navigator", value: "1.0.0 in CMake, not tagged or released" },
-      { label: "NavLink submodule", value: "v2.4.0" },
-      { label: "Simulator SDK", value: "Vayu v0.2.1" },
+      { label: "Navigator", value: "Packaged releases at navrobotec.in/download" },
+      { label: "NavLink submodule", value: "v4.5.0" },
+      { label: "Simulator SDK", value: "Vayu v0.7.3" },
       { label: "vayu_headless", value: "0.0.1" },
     ],
     sections: [
@@ -372,8 +372,9 @@ export const PARTS: Part[] = [
         heading: "Installing",
         blocks: [
           p(
-            "There is no packaged release yet: no tags and no download page. Navigator is built from source.",
+            "Packaged builds for Windows, macOS (Apple silicon) and Linux are on the download page, navrobotec.in/download, and are served from get.navrobotec.in. The flight simulator is included in the Linux and macOS builds, not yet in the Windows one.",
           ),
+          p("To build from source instead:"),
           code(
             "git submodule update --init --recursive",
             "cmake -S navigator -B build",
@@ -383,7 +384,7 @@ export const PARTS: Part[] = [
             "It needs Qt6 (Core, Widgets, SerialPort, Network), assimp and libpulse. Pass -DNAVIGATOR_SITL=OFF to build without the simulator. Tests run with ctest --test-dir build; the headless SDK has its own tests, run with python3 -m pytest tests in navigator/headless-sdk.",
           ),
           p(
-            "The simulator needs the Vayu SITL SDK release. Without it the station still runs and the simulator reports itself unavailable. On Windows there is a ground-station-only CI build, without the simulator. The dockable layout is experimental (Window, Dockable layout, or NAVIGATOR_DOCKING=1).",
+            "The simulator needs the Vayu SITL SDK release. Without it the station still runs and the simulator reports itself unavailable. The Windows build is ground station only, without the simulator. The dockable layout is experimental (Window, Dockable layout, or NAVIGATOR_DOCKING=1).",
           ),
         ],
       },
@@ -410,7 +411,6 @@ export const PARTS: Part[] = [
       "tools/autotune/",
     ],
     lacks: [
-      "No packaged release, installer or download page.",
       "No user manual and no screenshots page.",
       "Tested here with Qt 6.4.2; continuous integration uses a newer Qt.",
     ],
