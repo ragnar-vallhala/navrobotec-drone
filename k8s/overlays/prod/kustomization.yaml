@@ -15,4 +15,4 @@ labels:
 
 images:
   - name: ghcr.io/ragnar-vallhala/navrobotec-drone
-    newTag: prod-20261215-1942-f31a211
+    newTag: prod-20261216-0932-c99bdf9
